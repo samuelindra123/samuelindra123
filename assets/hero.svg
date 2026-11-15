@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Samuel Indra Bastian — Software Engineer, Systems and Open Source">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090b10"/><stop offset=".55" stop-color="#111117"/><stop offset="1" stop-color="#050608"/></linearGradient>
+ <linearGradient id="red" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#ff7885"/><stop offset=".55" stop-color="#ed334d"/><stop offset="1" stop-color="#8c1125"/></linearGradient>
+ <linearGradient id="hair" x1="0" x2="1"><stop stop-color="#f5f5f7"/><stop offset="1" stop-color="#8a8e99"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#b32140" stop-opacity=".24"/><stop offset="1" stop-color="#b32140" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#ffffff" stroke-opacity=".045"/></pattern>
+</defs>
+<rect width="1200" height="340" rx="22" fill="url(#bg)"/><rect width="1200" height="340" rx="22" fill="url(#grid)"/>
+<circle cx="1042" cy="138" r="270" fill="url(#glow)"/>
+<path d="M0 339L420 339L800 0L710 0Z" fill="#f43f5e" fill-opacity=".035"/>
+<path d="M948 59L1127 246M1127 59L948 246" fill="none" stroke="#ff405b" stroke-opacity=".10" stroke-width="78" stroke-linecap="square"/>
+<path d="M958 54L1111 243M1115 54L958 243" fill="none" stroke="url(#red)" stroke-width="18" stroke-linecap="square"/>
+<path d="M1125 45L1172 45M1172 45L1172 92" stroke="#ff4962" stroke-width="2" fill="none" opacity=".7"/>
+<path d="M26 294L26 314L46 314" stroke="#ff4962" stroke-width="2" fill="none" opacity=".7"/>
+<rect x="70" y="55" width="7" height="20" rx="2" fill="#fb475d"/>
+<text x="92" y="71" fill="#a6a8b0" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="4">ENGINEERING / SYSTEMS / OPEN SOURCE</text>
+<text x="68" y="151" fill="url(#hair)" font-family="Arial, Helvetica, sans-serif" font-size="57" font-weight="800" letter-spacing="-1.5">SAMUEL INDRA</text>
+<text x="68" y="217" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="70" font-weight="900" letter-spacing="-2">BASTIAN<tspan fill="#ed3c54">.</tspan></text>
+<text x="70" y="258" fill="#bfc1c8" font-family="Arial, Helvetica, sans-serif" font-size="21">Software Engineering  <tspan fill="#fa5068">/</tspan>  Backend Architecture  <tspan fill="#fa5068">/</tspan>  Linux Systems</text>
+<path d="M70 283H717" stroke="#3f414b" stroke-width="1"/>
+<text x="70" y="310" fill="#82858f" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="2">BUILD WITH PURPOSE. OPTIMIZE WITH EVIDENCE.</text>
+<rect width="1198" height="338" x="1" y="1" rx="21" stroke="#45414b" stroke-opacity=".58" fill="none"/>
+</svg>
